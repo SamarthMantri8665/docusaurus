@@ -29,7 +29,7 @@ const sidebars: SidebarsConfig = {
       label: 'Guides',
       link: {
         type: 'generated-index',
-        title: 'Docusaurus Guides',
+        title: 'Docusaurus Guiding by Sam',
         description:
           "Let's learn about the most important Docusaurus concepts!",
         keywords: ['guides'],
